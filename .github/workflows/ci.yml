@@ -18,7 +18,9 @@ env:
 jobs:
   ci:
     name: CI — JFeelgoodOfficial/minicuration
-    runs-on: ubuntu-latest
+    # Pinned: ubuntu-latest is now 26.04, which Playwright 1.59 cannot install
+    # browsers on. Move this together with @playwright/test.
+    runs-on: ubuntu-24.04
 
     steps:
       # ── 1. Checkout repo and cache dependencies ───────────────────────────
